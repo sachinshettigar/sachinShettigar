@@ -1,6 +1,6 @@
 <a href="https://sachinshettigar.github.io"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Sachin Shettigar, Engineer & builder. Exploring AI. Betting on humans."></picture></a>
 
-I've spent over 12 years building web and mobile software for real users. These days, a lot of my time goes into exploring AI and new tools, figuring out what's genuinely useful, and building both the software and the teams to solve real problems.
+For over 12 years, I've built web and mobile software that people actually rely on. Today, I focus on finding where AI and new technology can make a real difference, and building the products and teams that solve those problems for good.
 
 <a href="https://sachinshettigar.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-website-dark.svg"><img src="assets/go-website-light.svg" width="140" alt="Website"></picture></a>
 <a href="https://sachinshettigar.github.io/projects.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-projects-dark.svg"><img src="assets/go-projects-light.svg" width="140" alt="Projects"></picture></a>
